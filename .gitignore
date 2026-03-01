@@ -1,0 +1,32 @@
+# =========================
+# C++ & CMake Build Files (Engine)
+# =========================
+Engine/cmake-build-*/
+Engine/out/
+Engine/build/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+*.ninja
+*.o
+*.obj
+
+# =========================
+# C# & Visual Studio Files (UI)
+# =========================
+UI/bin/
+UI/obj/
+.vs/
+*.user
+*.suo
+*.db
+*.sqlite
+
+# =========================
+# IDE and OS Files
+# =========================
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
